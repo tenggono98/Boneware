@@ -24,7 +24,7 @@ jobs:
 
       - name: Build Release
         shell: pwsh
-        run: msbuild build\Boneware.sln /p:Configuration=Release /m /verbosity:minimal
+        run: msbuild Boneware.sln /p:Configuration=Release /m /verbosity:minimal
 
       - name: Upload DLL
         uses: actions/upload-artifact@v4
